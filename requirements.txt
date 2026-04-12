@@ -2,5 +2,8 @@ pandas
 numpy
 matplotlib
 seaborn
-jupyter
 scikit-learn
+xgboost
+geopandas
+shapely
+jupyter
