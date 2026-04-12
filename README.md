@@ -2,6 +2,8 @@
 
 This project explores historical climate data from Indonesia and builds machine learning models to analyze seasonal patterns and predict key climate variables such as temperature, humidity, precipitation, and next-day rainfall.
 
+## Project report: [Modeling Indonesia Climate Report](Modeling_Indonesia_Climate_Report.pdf)
+
 ---
 
 ## Project Structure
